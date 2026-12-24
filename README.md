@@ -34,7 +34,7 @@ inventory and sales planning.
 - README.md
 
 ## 👨‍💻 Developed By
-N. Srinivasa Srikar
+Nalam.Srinivasa Srikar
 
-Computer Science and Engineering
-ANITS College
+Computer Science and Engineering(AI&ML)
+ANIL NEERUKONDA INSTUTE IF TECHONOLOGY AND SCIENCES
